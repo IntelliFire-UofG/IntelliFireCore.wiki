@@ -7,7 +7,6 @@
 1. Start doing 1:1 meetings with each team member
 2. Repo maintenance
 3. Social media push up!
-4. 
 ---
 
 ## **Blockers & Enhancement**
