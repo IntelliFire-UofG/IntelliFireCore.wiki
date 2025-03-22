@@ -30,8 +30,8 @@
 | Right Motor FWD   | 23 |
 | Right Motor BWD   | 22 |
 | ADS1115 Data R.   | 5 |
-| ADS1115 I2C In    | 2 |
-| ADS1115 I2C Out   | 3 |
+| ADS1115 I2C SDA   | 2 |
+| ADS1115 I2C SCL   | 3 |
 | L393M Flame 1     | 9 |
 | L393M Flame 2     | 10 |
 | Pump              | 11 |
