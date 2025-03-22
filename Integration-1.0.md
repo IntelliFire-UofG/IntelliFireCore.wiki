@@ -29,14 +29,14 @@
 | Right Motor PWM   | 13 |
 | Right Motor FWD   | 23 |
 | Right Motor BWD   | 22 |
-| ADS1115 Data R.   | **17** |
+| ADS1115 Data R.   | 5 |
 | ADS1115 I2C In    | 2 |
 | ADS1115 I2C Out   | 3 |
-| L393M Flame 1     | **22** |
-| L393M Flame 2     | **26** |
-| Pump              | **27** |
+| L393M Flame 1     | 9 |
+| L393M Flame 2     | 10 |
+| Pump              | 11 |
 | Ultrasonic Echo   | 24 |
-| Ultrasonic Trig   | **23** |
-| IR Presence       | **12** |
+| Ultrasonic Trig   | 25 |
+| IR Presence       | 16 |
 ---
  
